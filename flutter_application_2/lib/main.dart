@@ -25,8 +25,7 @@ class _HomeScreenState extends State<HomeScreen> {
   final List<Map<String, String>> languagesInfo = [
     {
       'name': 'Dart',
-      'image':
-          'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.png',
+      'image': 'assets/img/Dart.jpg',
       'desc': 'Lenguaje optimizado para apps móviles y web.',
     },
     {
@@ -161,8 +160,8 @@ class _HomeScreenState extends State<HomeScreen> {
               children: [
                 ClipRRect(
                   borderRadius: BorderRadius.circular(8),
-                  child: Image.network(
-                    lang['image']!,
+                  child: Image.asset(
+                    'assets/img/Dart.jpg',
                     height: 60,
                     width: 60,
                     fit: BoxFit.contain,
